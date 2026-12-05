@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-04T23:49:57Z",
+ "generated": "2026-12-05T11:10:14Z",
  "interval_minutes": 20,
  "monitoring": {
-  "last_run": "2026-12-04T23:49:54Z",
+  "last_run": "2026-12-05T11:10:10Z",
   "minutes_since_last_run": 0,
-  "runs_total": 1129,
-  "runs_last_24h": 9,
+  "runs_total": 1136,
+  "runs_last_24h": 13,
   "expected_runs_24h": 72,
   "recent_runs": [
    "2026-12-03T11:20:52Z",
@@ -20,7 +20,14 @@
    "2026-12-04T17:28:27Z",
    "2026-12-04T19:16:57Z",
    "2026-12-04T19:52:50Z",
-   "2026-12-04T23:49:54Z"
+   "2026-12-04T23:49:54Z",
+   "2026-12-05T00:15:04Z",
+   "2026-12-05T01:55:43Z",
+   "2026-12-05T02:38:34Z",
+   "2026-12-05T07:29:31Z",
+   "2026-12-05T08:31:32Z",
+   "2026-12-05T10:55:41Z",
+   "2026-12-05T11:10:10Z"
   ],
   "interval_minutes": 20,
   "stale_after_minutes": 180,
@@ -28,8 +35,8 @@
   "status": "ACTIVE",
   "workflow_url": "https://github.com/BioComputingUP/dome-tracking/actions/workflows/tracker-check.yml"
  },
- "runs_total": 1129,
- "last_run": "2026-12-04T23:49:54Z",
+ "runs_total": 1136,
+ "last_run": "2026-12-05T11:10:10Z",
  "resource_count": 5,
  "target": 0.99,
  "dashboard_url": "https://biocomputingup.github.io/dome-tracking/",
@@ -53,43 +60,43 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-09-25T17:13:05Z",
-   "last_checked": "2026-12-04T23:49:55Z",
+   "last_checked": "2026-12-05T11:10:11Z",
    "final_url": "https://registry.dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
    "windows": {
     "today": {
      "uptime": 1.0,
-     "coverage": 0.125,
-     "checks": 9,
+     "coverage": 0.20588235294117646,
+     "checks": 7,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
-     "coverage": 0.1130952380952381,
-     "checks": 57,
+     "coverage": 0.11158798283261803,
+     "checks": 52,
      "down": 0,
      "challenged": 0
     },
     "30d": {
      "uptime": 1.0,
-     "coverage": 0.16805555555555557,
-     "checks": 363,
+     "coverage": 0.16823751178133836,
+     "checks": 357,
      "down": 0,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9937998228520815,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9938380281690141,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 7,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9937998228520815,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9938380281690141,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 7,
      "challenged": 0
     }
@@ -97,7 +104,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 967
+    "mean_ms": 969
    }
   },
   {
@@ -111,43 +118,43 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-09-25T17:13:05Z",
-   "last_checked": "2026-12-04T23:49:55Z",
+   "last_checked": "2026-12-05T11:10:11Z",
    "final_url": "https://dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
    "windows": {
     "today": {
      "uptime": 1.0,
-     "coverage": 0.125,
-     "checks": 9,
+     "coverage": 0.20588235294117646,
+     "checks": 7,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
-     "coverage": 0.1130952380952381,
-     "checks": 57,
+     "coverage": 0.11158798283261803,
+     "checks": 52,
      "down": 0,
      "challenged": 0
     },
     "30d": {
      "uptime": 1.0,
-     "coverage": 0.16805555555555557,
-     "checks": 363,
+     "coverage": 0.16823751178133836,
+     "checks": 357,
      "down": 0,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9937998228520815,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9938380281690141,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 7,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9937998228520815,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9938380281690141,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 7,
      "challenged": 0
     }
@@ -169,43 +176,43 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-09-25T17:13:05Z",
-   "last_checked": "2026-12-04T23:49:55Z",
+   "last_checked": "2026-12-05T11:10:11Z",
    "final_url": "https://dome-copilot.ifca.es/",
    "url_review": false,
    "tls_warning": "HTTPSConnectionPool(host='dome-copilot.ifca.es', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed",
    "windows": {
     "today": {
      "uptime": 1.0,
-     "coverage": 0.125,
-     "checks": 9,
+     "coverage": 0.20588235294117646,
+     "checks": 7,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
-     "coverage": 0.1130952380952381,
-     "checks": 57,
+     "coverage": 0.11158798283261803,
+     "checks": 52,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9559228650137741,
-     "coverage": 0.16805555555555557,
-     "checks": 363,
+     "uptime": 0.9551820728291317,
+     "coverage": 0.16823751178133836,
+     "checks": 357,
      "down": 16,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9849424269264836,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9850352112676056,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 17,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9849424269264836,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9850352112676056,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 17,
      "challenged": 0
     }
@@ -213,7 +220,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤1000 ms",
-    "mean_ms": 610
+    "mean_ms": 607
    }
   },
   {
@@ -227,43 +234,43 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-09-25T17:13:05Z",
-   "last_checked": "2026-12-04T23:49:55Z",
+   "last_checked": "2026-12-05T11:10:11Z",
    "final_url": "https://osai.dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
    "windows": {
     "today": {
      "uptime": 1.0,
-     "coverage": 0.125,
-     "checks": 9,
+     "coverage": 0.20588235294117646,
+     "checks": 7,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
-     "coverage": 0.1130952380952381,
-     "checks": 57,
+     "coverage": 0.11158798283261803,
+     "checks": 52,
      "down": 0,
      "challenged": 0
     },
     "30d": {
      "uptime": 1.0,
-     "coverage": 0.16805555555555557,
-     "checks": 363,
+     "coverage": 0.16823751178133836,
+     "checks": 357,
      "down": 0,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9929140832595217,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9929577464788732,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 8,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9929140832595217,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9929577464788732,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 8,
      "challenged": 0
     }
@@ -271,7 +278,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 957
+    "mean_ms": 959
    }
   },
   {
@@ -285,43 +292,43 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-09-25T17:13:05Z",
-   "last_checked": "2026-12-04T23:49:55Z",
+   "last_checked": "2026-12-05T11:10:11Z",
    "final_url": "https://observatory.dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
    "windows": {
     "today": {
      "uptime": 1.0,
-     "coverage": 0.125,
-     "checks": 9,
+     "coverage": 0.20588235294117646,
+     "checks": 7,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
-     "coverage": 0.1130952380952381,
-     "checks": 57,
+     "coverage": 0.11158798283261803,
+     "checks": 52,
      "down": 0,
      "challenged": 0
     },
     "30d": {
      "uptime": 1.0,
-     "coverage": 0.16805555555555557,
-     "checks": 363,
+     "coverage": 0.16823751178133836,
+     "checks": 357,
      "down": 0,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9937998228520815,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9938380281690141,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 7,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9937998228520815,
-     "coverage": 0.22369724588864673,
-     "checks": 1129,
+     "uptime": 0.9938380281690141,
+     "coverage": 0.22357803581972052,
+     "checks": 1136,
      "down": 7,
      "challenged": 0
     }
@@ -334,7 +341,7 @@
   }
  ],
  "activity": {
-  "generated": "2026-12-04T23:49:55Z",
+  "generated": "2026-12-05T11:10:12Z",
   "repos": {
    "dome-registry": {
     "name": "DOME Registry",
@@ -351,14 +358,14 @@
      "url": "https://github.com/BioComputingUP/dome-registry/commit/4978003db56b9a36bc078689ceb4bf51679be708"
     },
     "error": null,
-    "fetched_at": "2026-12-04T23:49:55Z",
+    "fetched_at": "2026-12-05T11:10:12Z",
     "freshness": "quiet"
    },
    "dome-ml": {
     "name": "DOME-ML website",
     "repo": "BioComputingUP/dome-ml-ui",
     "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-    "fetched_at": "2026-12-04T23:49:55Z",
+    "fetched_at": "2026-12-05T11:10:12Z",
     "freshness": "unknown"
    },
    "dome-copilot": {
@@ -376,14 +383,14 @@
      "url": "https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542"
     },
     "error": null,
-    "fetched_at": "2026-12-04T23:49:55Z",
+    "fetched_at": "2026-12-05T11:10:12Z",
     "freshness": "quiet"
    },
    "osai": {
     "name": "OSAI",
     "repo": "BioComputingUP/dome-ml-osai-ui",
     "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-    "fetched_at": "2026-12-04T23:49:55Z",
+    "fetched_at": "2026-12-05T11:10:12Z",
     "freshness": "unknown"
    },
    "dome-observatory": {
@@ -401,7 +408,7 @@
      "url": "https://github.com/BioComputingUP/dome-ml-observatory/commit/fba9d174a64a7ae43382ff58fec38229a5bedf41"
     },
     "error": null,
-    "fetched_at": "2026-12-04T23:49:55Z",
+    "fetched_at": "2026-12-05T11:10:12Z",
     "freshness": "recent"
    }
   }
