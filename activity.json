@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-13T18:22:14Z",
+ "generated": "2026-12-14T15:51:43Z",
  "repos": {
   "dome-registry": {
    "repo": "BioComputingUP/dome-registry",
    "html_url": "https://github.com/BioComputingUP/dome-registry",
    "default_branch": "main",
-   "pushed_at": "2026-07-29T13:14:04Z",
+   "pushed_at": "2026-12-14T12:45:28Z",
    "archived": false,
    "last_commit": {
-    "sha": "4978003db56b9a36bc078689ceb4bf51679be708",
-    "date": "2026-07-29T13:13:58Z",
+    "sha": "26c07ced0af5e815a6f1fbd83f2b32888b0fbe05",
+    "date": "2026-12-14T12:45:18Z",
     "author": "abdelghaniomar",
-    "message": "Add dome 2.0 schema + Logo modification",
-    "url": "https://github.com/BioComputingUP/dome-registry/commit/4978003db56b9a36bc078689ceb4bf51679be708"
+    "message": "DOME Copilot 1.0",
+    "url": "https://github.com/BioComputingUP/dome-registry/commit/26c07ced0af5e815a6f1fbd83f2b32888b0fbe05"
    },
    "error": null,
-   "fetched_at": "2026-12-13T18:22:14Z",
-   "freshness": "quiet"
+   "fetched_at": "2026-12-14T15:51:43Z",
+   "freshness": "active"
   },
   "dome-ml": {
    "repo": "BioComputingUP/dome-ml-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-13T18:22:14Z",
+   "fetched_at": "2026-12-14T15:51:43Z",
    "freshness": "unknown"
   },
   "dome-copilot": {
@@ -38,13 +38,13 @@
     "url": "https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542"
    },
    "error": null,
-   "fetched_at": "2026-12-13T18:22:14Z",
+   "fetched_at": "2026-12-14T15:51:43Z",
    "freshness": "quiet"
   },
   "osai": {
    "repo": "BioComputingUP/dome-ml-osai-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-13T18:22:14Z",
+   "fetched_at": "2026-12-14T15:51:43Z",
    "freshness": "unknown"
   },
   "dome-observatory": {
@@ -61,7 +61,7 @@
     "url": "https://github.com/BioComputingUP/dome-ml-observatory/commit/c04648aa1127b583b2f39acf19b9e7c3e3aa84df"
    },
    "error": null,
-   "fetched_at": "2026-12-13T18:22:14Z",
+   "fetched_at": "2026-12-14T15:51:43Z",
    "freshness": "active"
   }
  }
