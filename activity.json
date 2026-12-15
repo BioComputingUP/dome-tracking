@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-14T15:51:43Z",
+ "generated": "2026-12-15T12:50:35Z",
  "repos": {
   "dome-registry": {
    "repo": "BioComputingUP/dome-registry",
    "html_url": "https://github.com/BioComputingUP/dome-registry",
    "default_branch": "main",
-   "pushed_at": "2026-12-14T12:45:28Z",
+   "pushed_at": "2026-12-14T17:06:58Z",
    "archived": false,
    "last_commit": {
-    "sha": "26c07ced0af5e815a6f1fbd83f2b32888b0fbe05",
-    "date": "2026-12-14T12:45:18Z",
+    "sha": "69c8bdc172043fb67631858522f75e6bccebf960",
+    "date": "2026-12-14T17:06:51Z",
     "author": "abdelghaniomar",
-    "message": "DOME Copilot 1.0",
-    "url": "https://github.com/BioComputingUP/dome-registry/commit/26c07ced0af5e815a6f1fbd83f2b32888b0fbe05"
+    "message": "AI disclaimer update",
+    "url": "https://github.com/BioComputingUP/dome-registry/commit/69c8bdc172043fb67631858522f75e6bccebf960"
    },
    "error": null,
-   "fetched_at": "2026-12-14T15:51:43Z",
+   "fetched_at": "2026-12-15T12:50:35Z",
    "freshness": "active"
   },
   "dome-ml": {
    "repo": "BioComputingUP/dome-ml-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-14T15:51:43Z",
+   "fetched_at": "2026-12-15T12:50:35Z",
    "freshness": "unknown"
   },
   "dome-copilot": {
@@ -38,30 +38,30 @@
     "url": "https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542"
    },
    "error": null,
-   "fetched_at": "2026-12-14T15:51:43Z",
+   "fetched_at": "2026-12-15T12:50:35Z",
    "freshness": "quiet"
   },
   "osai": {
    "repo": "BioComputingUP/dome-ml-osai-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-14T15:51:43Z",
+   "fetched_at": "2026-12-15T12:50:35Z",
    "freshness": "unknown"
   },
   "dome-observatory": {
    "repo": "BioComputingUP/dome-ml-observatory",
    "html_url": "https://github.com/BioComputingUP/dome-ml-observatory",
    "default_branch": "main",
-   "pushed_at": "2026-12-09T10:18:37Z",
+   "pushed_at": "2026-12-15T12:39:03Z",
    "archived": false,
    "last_commit": {
-    "sha": "c04648aa1127b583b2f39acf19b9e7c3e3aa84df",
-    "date": "2026-12-09T10:18:35Z",
+    "sha": "7fa60a83e87724151ae08c852d81b034a96c650f",
+    "date": "2026-12-15T12:39:01Z",
     "author": "gavinfarrell",
-    "message": "UI: keep the search input inside its pill",
-    "url": "https://github.com/BioComputingUP/dome-ml-observatory/commit/c04648aa1127b583b2f39acf19b9e7c3e3aa84df"
+    "message": "News: sync from dome-ml-ui (FAIR for AI badge workshop card, MAQC 2026 items)",
+    "url": "https://github.com/BioComputingUP/dome-ml-observatory/commit/7fa60a83e87724151ae08c852d81b034a96c650f"
    },
    "error": null,
-   "fetched_at": "2026-12-14T15:51:43Z",
+   "fetched_at": "2026-12-15T12:50:35Z",
    "freshness": "active"
   }
  }
