@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T12:50:35Z",
+ "generated": "2026-12-16T23:36:03Z",
  "repos": {
   "dome-registry": {
    "repo": "BioComputingUP/dome-registry",
@@ -15,13 +15,13 @@
     "url": "https://github.com/BioComputingUP/dome-registry/commit/69c8bdc172043fb67631858522f75e6bccebf960"
    },
    "error": null,
-   "fetched_at": "2026-12-15T12:50:35Z",
+   "fetched_at": "2026-12-16T23:36:03Z",
    "freshness": "active"
   },
   "dome-ml": {
    "repo": "BioComputingUP/dome-ml-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-15T12:50:35Z",
+   "fetched_at": "2026-12-16T23:36:03Z",
    "freshness": "unknown"
   },
   "dome-copilot": {
@@ -38,30 +38,30 @@
     "url": "https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542"
    },
    "error": null,
-   "fetched_at": "2026-12-15T12:50:35Z",
+   "fetched_at": "2026-12-16T23:36:03Z",
    "freshness": "quiet"
   },
   "osai": {
    "repo": "BioComputingUP/dome-ml-osai-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-15T12:50:35Z",
+   "fetched_at": "2026-12-16T23:36:03Z",
    "freshness": "unknown"
   },
   "dome-observatory": {
    "repo": "BioComputingUP/dome-ml-observatory",
    "html_url": "https://github.com/BioComputingUP/dome-ml-observatory",
    "default_branch": "main",
-   "pushed_at": "2026-12-15T12:39:03Z",
+   "pushed_at": "2026-12-16T21:33:46Z",
    "archived": false,
    "last_commit": {
-    "sha": "7fa60a83e87724151ae08c852d81b034a96c650f",
-    "date": "2026-12-15T12:39:01Z",
+    "sha": "347ba28e424808fd017e0ef3c3eb3fbd5609c9c1",
+    "date": "2026-12-16T21:33:44Z",
     "author": "gavinfarrell",
-    "message": "News: sync from dome-ml-ui (FAIR for AI badge workshop card, MAQC 2026 items)",
-    "url": "https://github.com/BioComputingUP/dome-ml-observatory/commit/7fa60a83e87724151ae08c852d81b034a96c650f"
+    "message": "Search: model type typeahead suggests every corpus value, not only the seed vocabulary",
+    "url": "https://github.com/BioComputingUP/dome-ml-observatory/commit/347ba28e424808fd017e0ef3c3eb3fbd5609c9c1"
    },
    "error": null,
-   "fetched_at": "2026-12-15T12:50:35Z",
+   "fetched_at": "2026-12-16T23:36:03Z",
    "freshness": "active"
   }
  }
