@@ -49,3 +49,9 @@
 {"ts": "2026-12-09T12:57:10Z", "id": "dome-ml", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
 {"ts": "2026-12-09T12:57:10Z", "id": "osai", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
 {"ts": "2026-12-09T12:57:10Z", "id": "dome-observatory", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
+{"ts": "2026-12-21T05:19:18Z", "id": "dome-registry", "event": "state_change", "from": "up", "to": "down", "code": null, "reason": "connection_error", "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"}
+{"ts": "2026-12-21T05:19:18Z", "id": "osai", "event": "state_change", "from": "up", "to": "down", "code": null, "reason": "connection_error", "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"}
+{"ts": "2026-12-21T07:57:32Z", "id": "dome-registry", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
+{"ts": "2026-12-21T07:57:32Z", "id": "osai", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
+{"ts": "2026-12-21T19:25:14Z", "id": "dome-observatory", "event": "state_change", "from": "up", "to": "down", "code": null, "reason": "connection_error", "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"}
+{"ts": "2026-12-21T22:30:34Z", "id": "dome-observatory", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
