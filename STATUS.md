@@ -7,9 +7,9 @@
 | | |
 |---|---|
 | **Resources monitored** | 5 — every one, every 20 minutes, continuously |
-| **Last check** | 2026-12-25T22:45:02Z (0 min ago) |
-| **Runs in the last 24 h** | 16 of a target 72 |
-| **Checks recorded** | 1373 runs since monitoring began |
+| **Last check** | 2026-12-26T09:44:00Z (0 min ago) |
+| **Runs in the last 24 h** | 17 of a target 72 |
+| **Checks recorded** | 1381 runs since monitoring began |
 | **Runs on** | [GitHub Actions → tracker-check](https://github.com/BioComputingUP/dome-tracking/actions/workflows/tracker-check.yml) |
 | **Visual dashboard** | https://biocomputingup.github.io/dome-tracking/ |
 
@@ -31,7 +31,7 @@ Uptime = (up + challenged) ÷ recorded checks. Coverage = recorded ÷ expected c
 | DOME-ML website | [BioComputingUP/dome-ml-ui](https://github.com/BioComputingUP/dome-ml-ui) | — (never) | ⚪ unknown ⚠️ 404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret) | — |
 | DOME Copilot | [IFCA-Advanced-Computing/dome-copilot](https://github.com/IFCA-Advanced-Computing/dome-copilot) `master` | 2026-03-30T11:32:42Z (270 days ago) | 🔴 quiet (≥30 d) | [`e157c7b`](https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542) feat: make the model names configurable — Ignacio Heredia, 2026-03-30 |
 | OSAI | [BioComputingUP/dome-ml-osai-ui](https://github.com/BioComputingUP/dome-ml-osai-ui) | — (never) | ⚪ unknown ⚠️ 404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret) | — |
-| DOME Observatory | [BioComputingUP/dome-ml-observatory](https://github.com/BioComputingUP/dome-ml-observatory) `main` | 2026-12-18T02:07:49Z (7 days ago) | 🟡 recent (<30 d) | [`d24725e`](https://github.com/BioComputingUP/dome-ml-observatory/commit/d24725e16c4533f53aaa906ab3e675320a2369a2) Search: drop a needless escape in the Model type word match, which failed lint — gavinfarrell, 2026-12-18 |
+| DOME Observatory | [BioComputingUP/dome-ml-observatory](https://github.com/BioComputingUP/dome-ml-observatory) `main` | 2026-12-18T02:07:49Z (8 days ago) | 🟡 recent (<30 d) | [`d24725e`](https://github.com/BioComputingUP/dome-ml-observatory/commit/d24725e16c4533f53aaa906ab3e675320a2369a2) Search: drop a needless escape in the Model type word match, which failed lint — gavinfarrell, 2026-12-18 |
 
 ---
 
@@ -47,7 +47,14 @@ None.
 
 ### 📉 Below 99.00% over the last 30 days
 
-None.
+**4** resources, worst first.
+
+| Resource | 30d uptime | 30d coverage | Down checks |
+|---|---|---|---|
+| [DOME Registry](https://registry.dome-ml.org) | 98.44% | 15.11% | 5 |
+| [OSAI](https://osai.dome-ml.org) | 98.44% | 15.11% | 5 |
+| [DOME Observatory](https://observatory.dome-ml.org) | 98.44% | 15.11% | 5 |
+| [DOME-ML website](https://dome-ml.org) | 98.75% | 15.11% | 4 |
 
 ---
 
@@ -57,11 +64,11 @@ All 5 resources, sorted by name. Sortable and searchable on the [dashboard](http
 
 | Resource | State | Today | 7d | 30d | 90d | 365d | Coverage 30d | p95 30d |
 |---|---|---|---|---|---|---|---|---|
-| [DOME Copilot](https://dome-copilot.ifca.es/) | 🟢 up ⚠️ TLS | 100.00% | 100.00% | 100.00% | 98.73% | 98.76% | 15.02% | ≤1000 ms |
-| [DOME Observatory](https://observatory.dome-ml.org) | 🟢 up | 100.00% | 99.12% | 99.07% | 99.25% | 99.27% | 15.02% | ≤2000 ms |
-| [DOME Registry](https://registry.dome-ml.org) | 🟢 up | 100.00% | 99.12% | 99.07% | 99.25% | 99.27% | 15.02% | ≤2000 ms |
-| [DOME-ML website](https://dome-ml.org) | 🟢 up | 100.00% | 100.00% | 99.38% | 99.33% | 99.34% | 15.02% | ≤2000 ms |
-| [OSAI](https://osai.dome-ml.org) | 🟢 up | 100.00% | 99.12% | 99.07% | 99.18% | 99.20% | 15.02% | ≤2000 ms |
+| [DOME Copilot](https://dome-copilot.ifca.es/) | 🟢 up ⚠️ TLS | 100.00% | 100.00% | 100.00% | 98.72% | 98.77% | 15.11% | ≤1000 ms |
+| [DOME Observatory](https://observatory.dome-ml.org) | 🟢 up | 75.00% | 97.03% | 98.44% | 99.32% | 99.13% | 15.11% | ≤2000 ms |
+| [DOME Registry](https://registry.dome-ml.org) | 🟢 up | 75.00% | 97.03% | 98.44% | 99.32% | 99.13% | 15.11% | ≤2000 ms |
+| [DOME-ML website](https://dome-ml.org) | 🟢 up | 75.00% | 98.02% | 98.75% | 99.40% | 99.20% | 15.11% | ≤2000 ms |
+| [OSAI](https://osai.dome-ml.org) | 🟢 up | 75.00% | 97.03% | 98.44% | 99.25% | 99.06% | 15.11% | ≤2000 ms |
 
 ---
 
@@ -71,6 +78,14 @@ The newest entries from `events.jsonl`, the full audit trail of every state chan
 
 | When (UTC) | Resource | Change | Detail |
 |---|---|---|---|
+| 2026-12-26T09:08:55Z | DOME Observatory | 🔴 down → 🟢 up | `ok` |
+| 2026-12-26T09:08:55Z | OSAI | 🔴 down → 🟢 up | `ok` |
+| 2026-12-26T09:08:55Z | DOME-ML website | 🔴 down → 🟢 up | `ok` |
+| 2026-12-26T09:08:55Z | DOME Registry | 🔴 down → 🟢 up | `ok` |
+| 2026-12-26T08:48:42Z | DOME Observatory | 🟢 up → 🔴 down | `connection_refused` |
+| 2026-12-26T08:48:42Z | OSAI | 🟢 up → 🔴 down | `connection_refused` |
+| 2026-12-26T08:48:42Z | DOME-ML website | 🟢 up → 🔴 down | `connection_refused` |
+| 2026-12-26T08:48:42Z | DOME Registry | 🟢 up → 🔴 down | `connection_refused` |
 | 2026-12-21T22:30:34Z | DOME Observatory | 🔴 down → 🟢 up | `ok` |
 | 2026-12-21T19:25:14Z | DOME Observatory | 🟢 up → 🔴 down | `connection_error` |
 | 2026-12-21T07:57:32Z | OSAI | 🔴 down → 🟢 up | `ok` |
@@ -88,15 +103,7 @@ The newest entries from `events.jsonl`, the full audit trail of every state chan
 | 2026-11-10T22:18:04Z | DOME Copilot | 🔴 down → 🟢 up | `ok` |
 | 2026-11-09T16:05:52Z | DOME Copilot | 🟢 up → 🔴 down | `http_502` |
 | 2026-10-16T07:03:22Z | DOME Observatory | 🔴 down → 🟢 up | `ok` |
-| 2026-10-16T07:03:22Z | OSAI | 🔴 down → 🟢 up | `ok` |
-| 2026-10-16T07:03:22Z | DOME-ML website | 🔴 down → 🟢 up | `ok` |
-| 2026-10-16T07:03:22Z | DOME Registry | 🔴 down → 🟢 up | `ok` |
-| 2026-10-16T06:20:43Z | DOME Observatory | 🟢 up → 🔴 down | `connection_refused` |
-| 2026-10-16T06:20:43Z | OSAI | 🟢 up → 🔴 down | `connection_refused` |
-| 2026-10-16T06:20:43Z | DOME-ML website | 🟢 up → 🔴 down | `connection_refused` |
-| 2026-10-16T06:20:43Z | DOME Registry | 🟢 up → 🔴 down | `connection_refused` |
-| 2026-10-14T15:33:01Z | DOME Copilot | 🔴 down → 🟢 up | `ok` |
 
 ---
 
-Generated by [tracker/scripts/summarize.py](https://github.com/BioComputingUP/dome-tracking/blob/main/tracker/scripts/summarize.py) at **2026-12-25T22:45:06Z**, and rewritten after every check. Machine-readable: [summary.json](https://github.com/BioComputingUP/dome-tracking/blob/tracker-data/summary.json).
+Generated by [tracker/scripts/summarize.py](https://github.com/BioComputingUP/dome-tracking/blob/main/tracker/scripts/summarize.py) at **2026-12-26T09:44:04Z**, and rewritten after every check. Machine-readable: [summary.json](https://github.com/BioComputingUP/dome-tracking/blob/tracker-data/summary.json).
