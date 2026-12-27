@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-27",
+ "interval_minutes": 20,
+ "runs": 18,
+ "first_run": "2026-12-27T00:11:02Z",
+ "last_run": "2026-12-27T23:42:52Z",
+ "resources": {
+  "dome-registry": {
+   "checks": 18,
+   "up": 18,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 11323,
+   "latency_hist": [
+    0,
+    4,
+    14,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "dome-ml": {
+   "checks": 18,
+   "up": 18,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 12007,
+   "latency_hist": [
+    0,
+    2,
+    15,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "dome-copilot": {
+   "checks": 18,
+   "up": 18,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 10856,
+   "latency_hist": [
+    0,
+    4,
+    14,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "osai": {
+   "checks": 18,
+   "up": 18,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 13813,
+   "latency_hist": [
+    0,
+    2,
+    14,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "dome-observatory": {
+   "checks": 18,
+   "up": 18,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 12318,
+   "latency_hist": [
+    0,
+    2,
+    15,
+    1,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}
