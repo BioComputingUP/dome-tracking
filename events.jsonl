@@ -63,3 +63,5 @@
 {"ts": "2026-12-26T09:08:55Z", "id": "dome-ml", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
 {"ts": "2026-12-26T09:08:55Z", "id": "osai", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
 {"ts": "2026-12-26T09:08:55Z", "id": "dome-observatory", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
+{"ts": "2026-12-29T21:22:15Z", "id": "dome-registry", "event": "state_change", "from": "up", "to": "down", "code": null, "reason": "connection_error", "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"}
+{"ts": "2026-12-29T21:29:58Z", "id": "dome-registry", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
